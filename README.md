@@ -80,7 +80,7 @@ Este repositório é a parte de segurança. O kit **Claude Code de Produção** 
 - 6 skills, 3 subagentes, `CLAUDE.md` e testes-guarda para Django, Rails e React/TS
 - guia em PDF e 7 vídeo-aulas
 
-Testado em repositórios das três stacks e no Windows. **[LINK DA HOTMART]**
+Testado em repositórios das três stacks e no Windows.
 
 ## Quem fez
 
